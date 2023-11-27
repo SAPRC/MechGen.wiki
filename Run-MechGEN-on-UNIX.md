@@ -48,7 +48,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ```
 
    Before executing the command, make sure to:
-   * replace `[path_to_LambdaMOO]` with the actual LambdaMOO installation path.
+   * Replace `[path_to_LambdaMOO]` with the actual LambdaMOO installation path.
    * Optionally, specify a `[port_number]` that is not in use (the default is 7777 if not provided).
 
    Example:
