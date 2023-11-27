@@ -1,6 +1,8 @@
-This guide will walk you through the process of setting up MechGEN on your UNIX or Linux system and accessing it through [LambdaMOO](https://www.moo.mud.org/), a text-based virtual world server.
+# Guide for Installing and Using Your Own MechGEN on UNIX or Linux
 
-# Step 1: Download and Install Requirements
+This guide will walk you through the process of setting up your own MechGEN on a **UNIX or Linux** system and accessing it through [LambdaMOO](https://www.moo.mud.org/), a text-based virtual world server.
+
+## Step 1: Download and Install Requirements
 
 1. Download the [**MechGEN**](http://mechgen.cert.ucr.edu/) database
 
@@ -25,7 +27,7 @@ This guide will walk you through the process of setting up MechGEN on your UNIX 
    ```
 
 
-# Step 2: Launch the MechGen Database
+## Step 2: Launch the MechGen Database
 
 1. Prepare the Database File
 
@@ -55,7 +57,7 @@ This guide will walk you through the process of setting up MechGEN on your UNIX 
    ./MOO-1.8.1/moo MechGen_v1_new.db MechGen_v1_new_out.db 7777 &
    ```
 
-# Step 3: Connect to MechGen via Telnet
+## Step 3: Connect to MechGen via Telnet
 
   If the previous steps were successful, you should have your MechGen running in the background, and you can connect to it via Telnet in a new terminal:
 
@@ -87,7 +89,7 @@ This guide will walk you through the process of setting up MechGEN on your UNIX 
      **Now you can generate your own mechanisms following the instructions in the [users' maunal](https://intra.engr.ucr.edu/~carter/SAPRC/22/MechGen.pdf). Enjoy!**
 
 
-# Step 4: Close the Connection to MechGen
+## Step 4: Close the Connection to MechGen
 
   To close the connection to MechGen, you need to stop the process that runs MechGen in the background.
 
