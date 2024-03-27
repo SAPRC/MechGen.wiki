@@ -12,7 +12,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
 2. Download and Install the **LambdaMOO** server.
 
-   You can obtain it from `https://sourceforge.net/projects/lambdamoo/` and install it following the instructions in its `README` file:
+   You can obtain the server v1.8.1 from `https://sourceforge.net/projects/lambdamoo/` and install it following the instructions in its `README` file:
 
    ```
    sh configure
@@ -20,7 +20,27 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ``` 
    This will compile LambdaMOO, resulting in an executable file called `moo`.
 
-3. Install the **Telnet** protocol
+3. Download and Install the MOO server extension: **File Utilities Package (FUP)**. This extension enables the downloading of MechGen output files directly to your MechGen using the `fileout` command (See MechGen manual for more details).
+   
+   You can download FUP from `https://www.moo-cows.com/downloads.html` and follow the installation guidelines provided in the `ext-FUP.INSTALL` file:
+
+   ```
+   cp ext-FUP.c [moo_src_folder]/.     # Copy the files: ext-FUP.c and ext-FUP_options.h into your MOO source folder.
+   cp ext-FUP_options.h [moo_src_folder]/.
+   cp extensions.c [moo_src_folder]/extensions.c  # Update the extensions.c file in the MOO source folder to enable FUP functionality.
+   ```
+
+   You can also modify `#define EXTERN_FILES_DIR` in the `ext-FUP_options.h` to designate your preferred location for saving MechGen output files. These files will be stored in a `Users` subfolder at the path you specify, or by default, in the `files/` directory within the MOO server source folder.
+
+   **Important!**  You must create the folder to store the outputs:
+
+   ```
+   mkdir [your_EXTERN_FILES_DIR]/Users
+   ```
+
+   After configuring FUP, please recompile the MOO server as instructed in step 2 of this guide.
+
+4. Install the **Telnet** protocol
 
    ```
    sudo apt-get install telnet  # Use 'yum' or other package managers if needed
