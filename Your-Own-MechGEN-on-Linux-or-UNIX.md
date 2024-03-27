@@ -20,14 +20,16 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ``` 
    This will compile LambdaMOO, resulting in an executable file called `moo`.
 
-3. Download and Install the MOO server extension: **File Utilities Package (FUP)**. This extension enables the downloading of MechGen output files directly to your MechGen using the `fileout` command (See MechGen manual for more details).
+3. Optional: Download and Install the MOO server extension: **File Utilities Package (FUP)**. FUP facilitates the downloading of MechGen output files directly into your MechGen using the `fileout` command (for further details, refer to the MechGen manual). If not installed, it will not impact any other functionality of your MechGen database.
    
    You can download FUP from `https://www.moo-cows.com/downloads.html` and follow the installation guidelines provided in the `ext-FUP.INSTALL` file:
 
    ```
-   cp ext-FUP.c [moo_src_folder]/.     # Copy the files: ext-FUP.c and ext-FUP_options.h into your MOO source folder.
+   # Copy the files: ext-FUP.c and ext-FUP_options.h into your MOO source folder.
+   cp ext-FUP.c [moo_src_folder]/.
    cp ext-FUP_options.h [moo_src_folder]/.
-   cp extensions.c [moo_src_folder]/extensions.c  # Update the extensions.c file in the MOO source folder to enable FUP functionality.
+   # Update the extensions.c file in the MOO source folder to enable FUP functionality.
+   cp extensions.c [moo_src_folder]/extensions.c
    ```
 
    You can also modify `#define EXTERN_FILES_DIR` in the `ext-FUP_options.h` to designate your preferred location for saving MechGen output files. These files will be stored in a `Users` subfolder at the path you specify, or by default, in the `files/` directory within the MOO server source folder.
