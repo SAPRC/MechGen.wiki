@@ -22,7 +22,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
 3. Optional: Download and Install the MOO server extension: **File Utilities Package (FUP)**. FUP facilitates the downloading of MechGen output files directly into your MechGen using the `fileout` command (for further details, refer to the MechGen manual). If not installed, it will not impact any other functionality of your MechGen database.
    
-   You can download FUP from `https://www.moo-cows.com/downloads.html` and follow the installation guidelines provided in the `ext-FUP.INSTALL` file:
+   You can download FUP from `https://www.moo-cows.com/ftp/ext-FUP-1.8.tgz` and follow the installation guidelines provided in the `ext-FUP.INSTALL` file:
 
    ```
    # Copy the files: ext-FUP.c and ext-FUP_options.h into your MOO source folder.
