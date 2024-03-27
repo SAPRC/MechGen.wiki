@@ -40,7 +40,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    mkdir [your_EXTERN_FILES_DIR]/Users
    ```
 
-   After configuring FUP, please recompile the MOO server as instructed in step 2 of this guide.
+   After configuring FUP, please recompile the MOO server as instructed previously.
 
 4. Install the **Telnet** protocol
 
