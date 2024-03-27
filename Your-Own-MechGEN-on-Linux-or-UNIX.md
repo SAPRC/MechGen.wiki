@@ -37,7 +37,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    **Important!**  You must create the folder to store the outputs:
 
    ```
-   mkdir [your_EXTERN_FILES_DIR]/Users
+   mkdir -p [your_EXTERN_FILES_DIR]/Users
    ```
 
    After configuring FUP, please recompile the MOO server as instructed previously.
