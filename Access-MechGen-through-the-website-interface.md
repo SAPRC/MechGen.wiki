@@ -21,3 +21,55 @@ This section includes links to obtain general information about MechGen and SAPR
 User can employ "user assignments" to add to or override the default mechanism assignments. This might be useful for advanced users for the purpose of developing new mechanisms consistent with new data or theories, or modeling experimental data that appear to be inconsistent with default MechGen predictions. This section is not discussed here as quick start up This section is not covered in this quick startup guide; please read the complete user manual for further details.
 ### User Account Section
 This section has links to log out, change user password, enable telnet logins, or completely delete this web and (if applicable) telnet account, or provide optional user information.
+
+***
+
+## Reactant Information Pages
+Reactant information pages are shown when new reactants are created or existing reactions are selected from the main menu. The content of these pages varies depending on whether the reactant is a stable compound or an intermediate, and whether the reactant has undergone a "react completely" operation. 
+
+The following figures illustrate examples of a stable reactant "MEK" and a radical reactant "RAD-4". The contents of these pages are as follows:
+### Header
+The top section gives basic information about the reactant, including its structure in both MechGen and SMILES format, and lumping information if applicable.
+### Generate Reactions
+In the case of stable compounds, this section gives links to generate single step reactions or complete reactions of the various type that this reactant can undergo, which is reaction with OH, NO3, and photolysis in the case of MEK, but can also include unimolecular reactions or reactions with O3, O3P, depending on the compound. If reactions of this compound have previously been used in deriving a SAPRC mechanism, the page also includes a "Get Reaction Assignments" link to obtain information about the assignments that were used in previous complete mechanism generations for this compound.
+
+In the case of reactant pages for intermediates, this section gives the results of a single step reaction of this radical, and a link to react this radical completely. 
+### Groups
+This section lists MechGen groups in the molecule and how they were used to estimate the heat of formation. 
+### Estimated vapor pressure
+Stable reactants only. Information about how the vapor pressure is estimated.
+
+***
+
+## Generating Single Step Reactions
+Generating single step reactions is the best means to obtain information about reactions of individual compounds or radicals, and obtaining documentation information about how the results were derived or assigned. Once a single step reaction is generated, an associated single step reaction results page will be displayed. 
+
+These consist of lists of reactions and estimation methods or mechanism assignments used. Example of single step reaction output for intermediates is shown in Figure 5.
+
+***
+
+## Full Mechanism Generation
+The full mechanism generation process involves reacting all radicals formed in the initial reactions, then reacting the intermediates formed that need to be reacted, until only stable or species or basic species that do not need to be reacted remain. This can take a significant amount of time for larger molecules. 
+
+If the compound has more than 9 groups, the "Generate Reaction" section will not contain any active links to generate full reactions -- only single step reactions can be generated using the web system for such compounds. 
+
+Once the full reaction generation is complete a page showing the generated reaction is displayed with links for downloading the reaction or product lists. An example of the portions of such a page is shown as Figure 6. 
+
+The top part of the page has links for downloading the list of products and reactants in the explicit, minimally processed, and (if applicable) lumped mechanisms in various formats. The download options include the following:
+
+**Full mechanism (reactions)**: Reactions, rate constant parameters, and branching ratios in tab-separated format. Columns in this spreadsheet include reaction number, A, Ea, and B parameters for calculating temperature dependences where k(T)=A*exp(-Ea/T)*(T/300)B, the weighting factor used during mechanism generation, the rate constant at the default temperature, and the reaction itself. For photolysis reactions, the name of the SAPRC-22 photolysis file is given in the column used for Ea and the overall quantum yield is in the column used for B, and the rate constant is shown for overhead sunlight for standard reaction conditions.
+
+**Full mechanism (Products)**: List of products and their estimated yields for the standard environmental conditions. 
+
+**Processed mechanism (reactions & tab-separated format)**: List of products and intermediates (steady state species) in the minimally reduced processed mechanism. The product and intermediate listings include columns with the product or intermediate number, the name used for the product or intermediate in the reaction listings (either a standard SAPRC name or system generated), and the structure. The reaction section includes columns with the reaction number, A, Ea, and B parameters and rate constant at the default temperature (or photolysis file names and quantum yields and photolysis rates for overhead sunlight for photolysis reactions), and the reactions.
+
+**Processed mechanism in (SAPRC .RXN format)**: This gives the processed mechanism in the format that can be used with SAPRC base mechanism.
+
+***
+
+## Modifying Mechanism Generation Options
+The options that affect mechanism generation and results processing in the reactor that the user can modify are listed and summarized in the following Table, which also gives the defaults for these options. These can be modified using links or input boxes in the "Reactor options" or "Advanced Options" sections of the main menu. Note that changing the lumping method or creating or deleting user mechanisms will delete any previous full reaction results that may have been generated.
+
+
+
+
