@@ -1,4 +1,4 @@
-# Basic Operations for MechGen Web Users
+
 MechGen is a computer program that can be used to generate gas-phase reactions of volatile organic compounds and the products they form at temperatures at or near 298 K and pressures at or near 1 atmosphere. The reactions can be generated in either in "single step" mode to see the predictions and documentation for a single reaction, or in "react completely" mode to also react the intermediates formed to obtain a complete mechanism leading to stable products. The stable products can then be reacted as separate operations. Results are displayed to the user or can be downloaded for further analysis. 
 
 MechGen can be accessed using the web interface that is currently available at: [http://mechgen.cert.ucr.edu](http://mechgen.cert.ucr.edu). This quick guide will walk through the basic operations for web users. If you are unable to access this website, please contact the author, William P. L. Carter: carter@cert.ucr.edu. Documents giving more information on MechGen and how it derives chemical mechanisms are available through the MechGen web site.
@@ -10,7 +10,6 @@ When first accessing the MechGen website, the user is presented with a login pag
 
 ## Main Menu
 When first logged into the system, the user is presented with a web page with a reactor with the default settings when a new user reactor is created. In Figure 2, one reactant has been created and fully reacted for illustration. These sections of the web page in Figure 2 are as follows:
-![F2](https://github.com/SAPRC/MechGenv1/assets/48296646/543637ff-b27e-431e-bca2-6b3d67084f19)
 
 * **Header**
 
@@ -40,10 +39,13 @@ Users can employ "user assignments" to add to or override the default mechanism 
 
 This section has links to log out, change user password, enable telnet logins, or completely delete this web and (if applicable) telnet account, or provide optional user information.
 
+![F2](https://github.com/SAPRC/MechGenv1/assets/48296646/543637ff-b27e-431e-bca2-6b3d67084f19)
+
 ***
 
 ## Reactant Information Pages
 Reactant information pages are shown when new reactants are created, or existing reactions are selected from the main menu. The content of these pages varies depending on whether the reactant is a stable compound or an intermediate, and whether the reactant has undergone a "react completely" operation. Figure 3 and Figure 4 illustrate examples of a stable reactant methyl ethyl ketone and of one of the radicals formed after it reacts. The contents of these pages are as follows:
+
 ![F3](https://github.com/SAPRC/MechGenv1/assets/48296646/a224352d-0289-4a96-b8c0-c09930e0d244)
 ![F4](https://github.com/SAPRC/MechGenv1/assets/48296646/e864c969-15dd-44a9-9eb9-0eedcd60df16)
 
@@ -72,6 +74,7 @@ Information about how the vapor pressure is estimated.
 Generating single step reactions is the best means to obtain information about reactions of individual compounds or radicals, and obtaining documentation information about how the results are derived or assigned. Once a single step reaction is generated, an associated single step reaction results page will be displayed.
  
 These consist of lists of reactions and estimation methods, or mechanism assignments used. Example of single step reaction output for a stable reactant is shown in Figure 5.
+
 ![F5](https://github.com/SAPRC/MechGenv1/assets/48296646/7b3c20e1-5a6a-4fcc-8ff7-4d67a195c3bb)
 
 ***
@@ -92,7 +95,6 @@ The full mechanism generation process involves reacting all radicals formed in t
 If the compound has more than 9 groups, the "Generate Reaction" section will not contain any active links to generate full reactions -- only single step reactions can be generated using the web system for such compounds. Telnet logins are required to generate mechanisms for login compounds. The main menu (Figure 1) has links to create a telnet login.
 
 Once the full reaction generation is completed, a page showing the generated reaction is displayed with links for downloading the reaction or product lists. An example of the portions of such a page is shown as Figure 6.
-![F6](https://github.com/SAPRC/MechGenv1/assets/48296646/b6ca0cf1-b95e-441e-bb52-b4778981bd2b)
  
 In Figure 6, the top part of the page has links for downloading the list of products and reactants in the explicit, minimally processed, and (if applicable) lumped mechanisms in various formats. The download options include the following:
 
@@ -111,6 +113,8 @@ List of products and intermediates (steady state species) in the minimally reduc
 * **Processed mechanism in (SAPRC .RXN format)**
 
 This gives the processed mechanism in the format that can be used with SAPRC base mechanism and the SAPRC box modeling software. Links to obtain the SAPRC mechanism files and software are available at: [https://intra.engr.ucr.edu/~carter/SAPRC/SAPRCfiles.htm](https://intra.engr.ucr.edu/~carter/SAPRC/SAPRCfiles.htm)
+
+![F6](https://github.com/SAPRC/MechGenv1/assets/48296646/b6ca0cf1-b95e-441e-bb52-b4778981bd2b)
 
 ***
 
