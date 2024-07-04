@@ -46,10 +46,6 @@ This section has links to log out, change user password, enable telnet logins, o
 ## Reactant Information Pages
 Reactant information pages are shown when new reactants are created, or existing reactions are selected from the main menu. The content of these pages varies depending on whether the reactant is a stable compound or an intermediate, and whether the reactant has undergone a "react completely" operation. Figure 3 and Figure 4 illustrate examples of a stable reactant methyl ethyl ketone and of one of the radicals formed after it reacts. The contents of these pages are as follows:
 
-![F3](https://github.com/SAPRC/MechGenv1/assets/48296646/a224352d-0289-4a96-b8c0-c09930e0d244)
-
-![F4](https://github.com/SAPRC/MechGenv1/assets/48296646/e864c969-15dd-44a9-9eb9-0eedcd60df16)
-
 * **Header**
 
 The top section gives basic information about the reactant, including its structure in both MechGen and SMILES format, and lumping information if applicable.
@@ -68,6 +64,11 @@ This section lists MechGen groups in the molecule and how they were used to esti
 * **Estimated vapor pressure (stable reactants only)**
 
 Information about how the vapor pressure is estimated.
+
+
+![F3](https://github.com/SAPRC/MechGenv1/assets/48296646/a224352d-0289-4a96-b8c0-c09930e0d244)
+
+![F4](https://github.com/SAPRC/MechGenv1/assets/48296646/e864c969-15dd-44a9-9eb9-0eedcd60df16)
 
 ***
 
