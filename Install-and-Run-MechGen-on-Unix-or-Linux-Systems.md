@@ -42,7 +42,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
    After configuring FUP, please recompile the MOO server as instructed previously.
 
-4. Install the **Telnet** protocol
+4. Install the **Telnet** protocol to enable access via Telnet
 
    ```
    sudo apt-get install telnet  # Use 'yum' or other package managers if needed
@@ -56,12 +56,12 @@ This guide will walk you through the process of setting up your own MechGEN on a
    To ensure compatibility with Linux, remove CRLF sequences (Windows line-termination characters) from the MechGen database:
 
    ```
-   tr -d '\015' < MechGen_v1.db > MechGen_v1_new.db
+   tr -d '\015' < MechGen_unix.db > out.db
    ```
    This command generates a new Linux-compatible MechGen database named `MechGen_v1_new.db`.
 
 
-2. Run the MechGen Database with Moo Server
+2. Run the MechGen Database with the Moo Server
 
    Launch the modified MechGen database with the Moo Server and create a checkpoint database named `MechGen_v1_new_out.db`:
 
