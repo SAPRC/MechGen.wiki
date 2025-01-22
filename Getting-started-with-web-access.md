@@ -1,7 +1,7 @@
 
 MechGen is a computer program that can be used to generate gas-phase reactions of volatile organic compounds and the products they form at temperatures at or near 298 K and pressures at or near 1 atmosphere. The reactions can be generated in either in "single step" mode to see the predictions and documentation for a single reaction, or in "react completely" mode to also react the intermediates formed to obtain a complete mechanism leading to stable products. The stable products can then be reacted as separate operations. Results are displayed to the user or can be downloaded for further analysis. 
 
-MechGen can be accessed using the web interface that is currently available at: [http://mechgen.cert.ucr.edu](http://mechgen.cert.ucr.edu). This quick guide will walk through the basic operations for web users. If you are unable to access this website, please contact the author, William P. L. Carter: carter@cert.ucr.edu. Documents giving more information on MechGen and how it derives chemical mechanisms are available through the MechGen web site.
+MechGen can be accessed using the web interface that is linked to the [MechGen web site] (https://intra.engr.ucr.edu/%7Ecarter/MechGen/). This quick guide available at that site will walk through the basic operations for web users. If you are unable to access this website, please contact the author, William P. L. Carter: carter@cert.ucr.edu. Documents giving more information on MechGen and how it derives chemical mechanisms are available through the MechGen web site.
 
 When first accessing the MechGen website, the user is presented with a login page shown on Figure 1. It includes a form to give a username and a password for new users to create a user-specific “reactor” system, or for returning users to access that reactor. Once created, the username and password are necessary to login back to your own reactor system in the future.
 ![F1](https://github.com/SAPRC/MechGenv1/assets/48296646/22e0245a-f264-4b70-862f-43fca5f1e679)
@@ -117,11 +117,5 @@ List of products and intermediates (steady state species) in the minimally reduc
 This gives the processed mechanism in the format that can be used with SAPRC base mechanism and the SAPRC box modeling software. Links to obtain the SAPRC mechanism files and software are available at: [https://intra.engr.ucr.edu/~carter/SAPRC/SAPRCfiles.htm](https://intra.engr.ucr.edu/~carter/SAPRC/SAPRCfiles.htm)
 
 ![F6](https://github.com/SAPRC/MechGenv1/assets/48296646/b6ca0cf1-b95e-441e-bb52-b4778981bd2b)
-
-***
-
-## Modifying Mechanism Generation Options
-The options that affect mechanism generation and results processing in the reactor that the user can modify are listed and summarized in Table 1, which also gives the defaults for these options. These can be modified using links or input boxes in the "Reactor options" or "Advanced Options" sections of the main menu. Note that changing the lumping method or creating or deleting user mechanisms will delete any previous full reaction results that may have been generated.
-![T1](https://github.com/SAPRC/MechGenv1/assets/48296646/def8706b-e6a7-48e5-aa9f-c5fa7ab5e9af)
 
 ***
