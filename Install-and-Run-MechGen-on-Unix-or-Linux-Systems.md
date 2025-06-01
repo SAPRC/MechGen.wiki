@@ -4,10 +4,12 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
 ## Step 1: Download and Install Requirements
 
-1. Download the [**MechGEN**](http://mechgen.cert.ucr.edu/) database
+1. Download a version of the [MechGen](http://mechgen.cert.ucr.edu/) database for Unix/Linux.
+
+   Example:
 
    ```
-   wget https://intra.engr.ucr.edu/~carter/MechGen/MechGen_v1.db
+   wget https://github.com/SAPRC/MechGen/blob/master/src/MechGen.db
    ```
 
 2. Download and install the **LambdaMOO** server.
@@ -20,7 +22,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ``` 
    This will compile LambdaMOO, resulting in an executable file called `moo`.
 
-3. **Optional**: Download and Install the MOO server extension: **File Utilities Package (FUP)**.
+   **Optional**: Download and Install the MOO server extension: **File Utilities Package (FUP)**.
 
    FUP facilitates the downloading of MechGen output files directly into your MechGen using the `fileout` command (for further details, refer to the MechGen manual). If not installed, it will not impact any other functionality of your MechGen database.
    
@@ -48,7 +50,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
 
 
-4. Install the **Telnet** protocol to enable access via Telnet
+3. Install the **Telnet** protocol to enable access via Telnet
 
    ```
    sudo apt-get install telnet  # Use 'yum' or other package managers if needed
@@ -81,17 +83,25 @@ This guide will walk you through the process of setting up your own MechGEN on a
   telnet localhost [port_number]  # Use the port number specified earlier (or 7777 if not specified)
   ```
 
-  1. Configure MechGen in the First Login
+  1. Configure MechGen on First Login
 
-     During the first-time login, you will need to connect as an **owner** to set up a password for your MechGen account, following the instructions displayed on the screen:
+     During your first login, you must connect using the admin account `owner` to set up passwords for both the `owner` (admin) and `mechgen` (primary user) accounts. Start by entering:
 
      ```
+     telnet localhost [port_number]
      connect owner
+     ```
+
+     Then follow the on-screen instructions to set your password and confirm the configuration:
+
+     ```
      [your_password] # Initialize your password
      yes # Confirm the configuration
      ```
 
-     Upon successful completion, you'll be logged out automatically.
+     After completing the setup, you will be logged out automatically.
+
+     **Important!** You will **NOT** be able to access the MechGen database unless the owner account has been configured.
 
   2. Log In and Access the MechGen Reactor
 
@@ -102,7 +112,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
      connect mechgen [your_password]
      ```
 
-     **Now you can generate your own mechanisms following the instructions in the [users' manual](https://intra.engr.ucr.edu/~carter/SAPRC/22/MechGen.pdf). Enjoy!**
+     **Now you can generate your own mechanisms following the instructions in the [complete users' manual](https://mechgen.cert.ucr.edu/MechGenMan.pdf). Enjoy!**
 
 
 ## Step 4: Close the Connection to MechGen
