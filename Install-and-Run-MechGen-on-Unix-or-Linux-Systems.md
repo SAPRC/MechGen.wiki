@@ -10,7 +10,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    wget https://intra.engr.ucr.edu/~carter/MechGen/MechGen_v1.db
    ```
 
-2. Download and Install the **LambdaMOO** server.
+2. Download and install the **LambdaMOO** server.
 
    You can obtain the server v1.8.1 from `https://sourceforge.net/projects/lambdamoo/` and install it following the instructions in its `README` file:
 
@@ -20,7 +20,9 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ``` 
    This will compile LambdaMOO, resulting in an executable file called `moo`.
 
-3. Optional: Download and Install the MOO server extension: **File Utilities Package (FUP)**. FUP facilitates the downloading of MechGen output files directly into your MechGen using the `fileout` command (for further details, refer to the MechGen manual). If not installed, it will not impact any other functionality of your MechGen database.
+3. **Optional**: Download and Install the MOO server extension: **File Utilities Package (FUP)**.
+
+   FUP facilitates the downloading of MechGen output files directly into your MechGen using the `fileout` command (for further details, refer to the MechGen manual). If not installed, it will not impact any other functionality of your MechGen database.
    
    You can download FUP from `https://www.moo-cows.com/ftp/ext-FUP-1.8.tgz` and follow the installation guidelines provided in the `ext-FUP.INSTALL` file:
 
@@ -32,15 +34,19 @@ This guide will walk you through the process of setting up your own MechGEN on a
    cp extensions.c [moo_src_folder]/extensions.c
    ```
 
-   You can also modify `#define EXTERN_FILES_DIR` in the `ext-FUP_options.h` to designate your preferred location for saving MechGen output files. These files will be stored in a `Users` subfolder at the path you specify, or by default, in the `files/` directory within the MOO server source folder.
+   You can also modify `#define EXTERN_FILES_DIR` in the `ext-FUP_options.h` to designate your preferred location for saving MechGen output files.
 
-   **Important!**  You must create the folder to store the outputs:
+   **Important!**  You **MUST** create a subfolder named `Users` under the path specified by `EXTREN_FILES_DIR` (by default, this is the `files`/ directory in the MOO server source folder):
 
    ```
    mkdir -p [your_EXTERN_FILES_DIR]/Users
    ```
 
-   After configuring FUP, please recompile the MOO server as instructed previously.
+    When saving output files, MechGen will automatically create a subfolder inside `Users` named after the current user. If the `Users` folder does not exist, file output features such as `fileout` will **NOT** work.
+
+    After configuring FUP, please recompile the MOO server as previously instructed to ensure the changes take effect.
+
+
 
 4. Install the **Telnet** protocol to enable access via Telnet
 
@@ -49,19 +55,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
    ```
 
 
-## Step 2: Launch the MechGen Database
-
-1. Prepare the Database File
-
-   To ensure compatibility with Linux, remove CRLF sequences (Windows line-termination characters) from the MechGen database:
-
-   ```
-   tr -d '\015' < MechGen_unix.db > out.db
-   ```
-   This command generates a new Linux-compatible MechGen database named `MechGen_v1_new.db`.
-
-
-2. Run the MechGen Database with the Moo Server
+## Step 2: Launch the MechGen Database with the Moo Server
 
    Launch the modified MechGen database with the Moo Server and create a checkpoint database named `MechGen_v1_new_out.db`:
 
@@ -89,7 +83,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
 
   1. Configure MechGen in the First Login
 
-     During the first-time login, you will need to connect as an **owner** to set up a password for your MechGen account following the instructions displayed on the screen:
+     During the first-time login, you will need to connect as an **owner** to set up a password for your MechGen account, following the instructions displayed on the screen:
 
      ```
      connect owner
@@ -108,7 +102,7 @@ This guide will walk you through the process of setting up your own MechGEN on a
      connect mechgen [your_password]
      ```
 
-     **Now you can generate your own mechanisms following the instructions in the [users' maunal](https://intra.engr.ucr.edu/~carter/SAPRC/22/MechGen.pdf). Enjoy!**
+     **Now you can generate your own mechanisms following the instructions in the [users' manual](https://intra.engr.ucr.edu/~carter/SAPRC/22/MechGen.pdf). Enjoy!**
 
 
 ## Step 4: Close the Connection to MechGen
