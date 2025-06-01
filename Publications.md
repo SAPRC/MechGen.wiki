@@ -2,6 +2,8 @@
 
 1. Carter, W. P. L., J. Jiang, J. J. Orlando, K. Barsanti: Derivation of atmospheric reaction mechanisms for volatile organic compounds by the SAPRC mechanism generation system (MechGen). Atmospheric Chemistry and Physics, 25(1), 199-242. https://doi.org/10.5194/acp-25-199-2025, 2025.
 
+2. Carter, W. P. L., Jiang, J., Wang, Z., and Barsanti, K. C.: The SAPRC Atmospheric Chemical Mechanism Generation System (MechGen), EGUsphere [preprint], https://doi.org/10.5194/egusphere-2025-1183, 2025.
+
 # Application
 
 1. Jiang, J., Carter, W. P. L., Cocker III, D. R., and Barsanti, K. C.: Development and Evaluation of a Detailed Mechanism for Gas-Phase Atmospheric Reactions of Furans, ACS Earth and Space Chemistry, 4, 1254–1268, https://doi.org/10.1021/acsearthspacechem.0c00058, 2020.
